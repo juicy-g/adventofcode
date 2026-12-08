@@ -1,0 +1,15 @@
+{
+  "name": "2026",
+  "module": "index.ts",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "type": "module",
+  "dependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
