@@ -30,7 +30,7 @@ inputArray.forEach((waypoint, index) => {
   if (distance == 0) {
     distance += waypoints.indexOf(waypoint, 1);
   } else {
-    let start = waypoints.indexOf(inputArray[index - 1]);
+    let start = waypoints.indexOf(inputArray[index - 1]!);
     let end = waypoints.indexOf(waypoint, start + 1);
     if (end != -1) distance += end - start;
   }
